@@ -1,0 +1,68 @@
+[
+  {
+    "id": "early-medieval",
+    "name": "Early Medieval",
+    "dates": "600–1200 CE",
+    "startYear": 600,
+    "endYear": 1200,
+    "referenceYear": 1000,
+    "geojson": "historical/early-medieval.geojson",
+    "overview": "A period of regional political formations, temple-centred patronage and major developments in sculpture, architecture and manuscript cultures.",
+    "boundaryStatus": "research-required"
+  },
+  {
+    "id": "late-medieval",
+    "name": "Late Medieval",
+    "dates": "1200–1526 CE",
+    "startYear": 1200,
+    "endYear": 1526,
+    "referenceYear": 1350,
+    "geojson": "historical/late-medieval.geojson",
+    "overview": "A period of diverse regional courts, Sultanate polities and continuing artistic traditions across the subcontinent.",
+    "boundaryStatus": "research-required"
+  },
+  {
+    "id": "early-modern",
+    "name": "Early Modern",
+    "dates": "1526–1707 CE",
+    "startYear": 1526,
+    "endYear": 1707,
+    "referenceYear": 1600,
+    "geojson": "historical/early-modern.geojson",
+    "overview": "A period of overlapping imperial and regional powers, courtly ateliers, illustrated manuscripts and varied regional artistic production.",
+    "boundaryStatus": "research-required"
+  },
+  {
+    "id": "regional-powers",
+    "name": "Regional Powers",
+    "dates": "1707–1858 CE",
+    "startYear": 1707,
+    "endYear": 1858,
+    "referenceYear": 1775,
+    "geojson": "historical/regional-powers.geojson",
+    "overview": "A period of changing regional powers, courtly patronage, Company-period art and new forms of artistic exchange.",
+    "boundaryStatus": "research-required"
+  },
+  {
+    "id": "colonial-modernity",
+    "name": "Colonial Modernity",
+    "dates": "1858–1947 CE",
+    "startYear": 1858,
+    "endYear": 1947,
+    "referenceYear": 1900,
+    "geojson": "historical/colonial-modernity.geojson",
+    "overview": "A period shaped by colonial institutions, art schools, print culture, the Bengal School and competing ideas of artistic modernity.",
+    "boundaryStatus": "research-required"
+  },
+  {
+    "id": "post-independence",
+    "name": "Post-Independence",
+    "dates": "1947–1980 CE",
+    "startYear": 1947,
+    "endYear": 1980,
+    "referenceYear": 1965,
+    "geojson": "historical/post-independence.geojson",
+    "overview": "A period of new national institutions, modernist practices and changing artistic identities after independence.",
+    "boundaryStatus": "research-required"
+  }
+]

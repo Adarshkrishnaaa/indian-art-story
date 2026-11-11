@@ -127,10 +127,6 @@ export default function App() {
 </section>
           <h1>An atlas of <em>Indian art</em><br />through time and place.</h1>
           <p className="intro-copy">Explore the changing cultural geography of the subcontinent. Move through historical periods, discover artistic centres and trace the relationships between political worlds and visual traditions.</p>
-          <div className="intro-meta">
-            <span><span className="meta-dot" /> INTERACTIVE HISTORICAL MAP</span>
-            <span>600–1980 CE</span>
-          </div>
         </section>
         <section className="about-section" id="about" aria-labelledby="about-title">
 

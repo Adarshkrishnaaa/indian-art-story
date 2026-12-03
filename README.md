@@ -16,7 +16,7 @@ This repository contains the Phase 1 application foundation and a map-ready inte
 - Research source register, boundary evidence register and artwork metadata template.
 - GitHub Pages deployment workflow.
 
-**Current limitation:** the container used to prepare this repository could not reach external download hosts. The modern India state boundary file is therefore an empty, clearly labelled placeholder. Historical territory files are also intentionally empty. The application tells the visitor when the state boundary file is missing. Run the download command below in an internet-connected environment to install the actual state geometry.
+**Current limitation:** the container used to prepare this repository could not reach external download hosts. The modern India state boundary file is therefore an empty, clearly labelled placeholder. Historical territory files are also intentionally empty. The application tells the visitor when the state boundary file is missing. Run the download command below in an internet-connected environment to install the actual state geometry. The dataset used in the web is limited and requires additional research effort to expand the artists count.  
 
 ## Requirements
 
@@ -77,7 +77,7 @@ MapLibre documentation: <https://maplibre.org/maplibre-gl-js/docs/>
 
 ## Academic submission note
 
-The DHCI project guide specifies Google Sites or WordPress as the submission website. Confirm with the instructor whether a GitHub Pages application is accepted as an alternative. If not, use this application as the interactive component and link to or embed it from a WordPress/Google Sites project site.
+Developed and deployed **Indian Art Story**, an interactive Digital Humanities project that explores the geographical and historical distribution of Indian artists through an interactive map and chronological timeline.The application is hosted on Vercel, with its source code and datasets maintained in GitHub. For the academic submission, the application can serve as the interactive component of the project.The submission platform will be aligned with the DHCI project guidelines, subject to confirmation from the instructor regarding acceptance of an independently hosted web application as an alternative.
 
 ## Repository structure
 

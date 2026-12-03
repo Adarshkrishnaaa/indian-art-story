@@ -96,7 +96,10 @@ export default function App() {
             <p>
               <strong>Indian Art Story</strong> is a Digital Humanities project
               exploring the geographical and historical distribution of Indian
-              artists, including artists of the Indian diaspora.
+              artists, including artists of the Indian diaspora.Indian Art Story is developed and submitted as the final project
+  for the Digital Humanities and Cultural Informatics (DHCI) course
+  offered by the School of Cultural Texts and Records (SCTR),
+  Jadavpur University.
             </p>
 
             <p>
@@ -112,7 +115,7 @@ export default function App() {
             </p>
 
             <p className="about-note">
-              This is an evolving research project. Information may be incomplete,
+              Information may be incomplete,
               approximate or subject to further verification.
             </p>
           </div>

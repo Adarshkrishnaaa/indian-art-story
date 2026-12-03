@@ -1,0 +1,622 @@
+
+[
+  {
+    "id": "artist-068",
+    "wikidataId": null,
+    "name": "Pestonji Bomanji",
+    "wikipediaTitle": "Pestonji Bomanji",
+    "birthYear": 1851,
+    "deathYear": 1938,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Artist active in colonial India, associated with the Bombay School.",
+    "period": "Colonial Period",
+    "activityStartYear": 1864,
+    "activityEndYear": 1938,
+    "birthplace": {
+      "city": null,
+      "state": null,
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "source": "https://csmvs.in/wp-content/uploads/2024/02/Guidebookinner-pages.pdf",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Mumbai is used as an approximate centre for his documented association with the Sir J. J. School of Art and the Bombay School."
+    },
+    "mapLocation": {
+      "lat": 19.0760,
+      "lon": 72.8777
+    },
+    "practice": [
+      "Painting",
+      "Portraiture",
+      "Oil painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://csmvs.in/wp-content/uploads/2024/02/Guidebookinner-pages.pdf"
+    ],
+    "dataNote": "Pestonji Bomanji studied at the Sir J. J. School of Art and became an important portrait painter associated with the Bombay School. CSMVS documents his life dates and artistic practice."
+  },
+  {
+    "id": "artist-069",
+    "wikidataId": null,
+    "name": "M. F. Pithawalla",
+    "wikipediaTitle": "M. F. Pithawalla",
+    "birthYear": 1872,
+    "deathYear": 1937,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Artist born in the Surat region and active in colonial India.",
+    "period": "Colonial Period",
+    "activityStartYear": 1888,
+    "activityEndYear": 1937,
+    "birthplace": {
+      "city": "Surat",
+      "state": "Gujarat",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "source": "https://dagworld.com/documenting-a-community-m-f-pithawalla.html",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Mumbai represents his documented professional activity after moving there; it is not his birthplace."
+    },
+    "mapLocation": {
+      "lat": 19.0760,
+      "lon": 72.8777
+    },
+    "practice": [
+      "Painting",
+      "Academic realism",
+      "Portraiture"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-13028---12674",
+      "https://dagworld.com/documenting-a-community-m-f-pithawalla.html"
+    ],
+    "dataNote": "M. F. Pithawalla was trained by John Griffiths at the Sir J. J. School of Art and became known for academic realist portraiture. Sources differ on his exact birthplace description, so the record uses Surat as the city-level birthplace."
+  },
+  {
+    "id": "artist-070",
+    "wikidataId": null,
+    "name": "Annada Prasad Bagchi",
+    "wikipediaTitle": "Annada Prasad Bagchi",
+    "birthYear": 1849,
+    "deathYear": 1905,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Bengali painter active in colonial Bengal.",
+    "period": "Colonial Period",
+    "activityStartYear": 1865,
+    "activityEndYear": 1905,
+    "birthplace": {
+      "city": "Shikharbali",
+      "state": "West Bengal",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://en.banglapedia.org/index.php?title=Bagchi%2C_Annada_Prasad",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata is used as the centre of his documented art education and professional activity."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Portraiture",
+      "Oil painting",
+      "Illustration",
+      "Engraving"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://en.banglapedia.org/index.php?title=Bagchi%2C_Annada_Prasad"
+    ],
+    "dataNote": "Annada Prasad Bagchi was a portrait painter and oil painter who studied at the Government Art School in Calcutta. He also produced illustrations of monuments and antiquities in Odisha."
+  },
+  {
+    "id": "artist-071",
+    "wikidataId": null,
+    "name": "Bamapada Bandopadhyay",
+    "wikipediaTitle": "Bamapada Bandopadhyay",
+    "birthYear": 1851,
+    "deathYear": 1932,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Bengali painter active in colonial India.",
+    "period": "Colonial Period",
+    "activityStartYear": null,
+    "activityEndYear": 1932,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://www.aakritiartgallery.com/issues/02962012/academic-naturalism-in-art-of-bengal-the",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata is a provisional centre for the Bengal academic art context; an exact studio or working address has not been established."
+    },
+    "mapLocation": null,
+    "practice": [
+      "Painting",
+      "Portraiture",
+      "Mythological painting",
+      "Academic realism"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.aakritiartgallery.com/issues/02962012/academic-naturalism-in-art-of-bengal-the"
+    ],
+    "dataNote": "Bamapada Bandopadhyay is documented as a portrait painter known for mythological subjects executed in an academic style. His exact birthplace and activity chronology require further verification."
+  },
+  {
+    "id": "artist-072",
+    "wikidataId": null,
+    "name": "Mukul Dey",
+    "wikipediaTitle": "Mukul Dey",
+    "birthYear": 1895,
+    "deathYear": 1989,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian artist associated with Santiniketan, the Bengal School, and modern printmaking.",
+    "period": "Colonial Period",
+    "activityStartYear": 1912,
+    "activityEndYear": 1947,
+    "birthplace": {
+      "city": "Sridhar Khola",
+      "state": "West Bengal",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-02110-1342",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata represents his documented training under Abanindranath Tagore and association with the Indian Society of Oriental Art."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Printmaking",
+      "Etching",
+      "Drypoint",
+      "Drawing",
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-02110-1342",
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-01497-3395"
+    ],
+    "dataNote": "Mukul Dey studied at Santiniketan and under Abanindranath Tagore. NGMA documents his training in etching and his engagement with drypoint printmaking. His life dates extend beyond the colonial period; the activity end date here marks the project's period boundary."
+  },
+  {
+    "id": "artist-073",
+    "wikidataId": null,
+    "name": "Sunayani Devi",
+    "wikipediaTitle": "Sunayani Devi",
+    "birthYear": 1875,
+    "deathYear": 1962,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian painter associated with the Tagore family and early modern art in Bengal.",
+    "period": "Colonial Period",
+    "activityStartYear": 1905,
+    "activityEndYear": 1947,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00354-4130",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata is used as the centre of her documented artistic and family context at Jorasanko."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Watercolour",
+      "Wash technique",
+      "Mythological subjects"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00354-4130",
+      "https://museumsofindia.gov.in/repository/record/ngma_blr-acc-no-00355-466",
+      "https://museumsofindia.gov.in/repository/record/vmh_kol-R7267-20694"
+    ],
+    "dataNote": "Sunayani Devi began painting seriously in adulthood and developed a personal visual language drawing on domestic life, mythology, and folk traditions. She continued working after 1947; the activity end date here marks the project's colonial-period boundary."
+  },
+  {
+    "id": "artist-074",
+    "wikidataId": null,
+    "name": "Abdur Rahman Chughtai",
+    "wikipediaTitle": "Abdur Rahman Chughtai",
+    "birthYear": 1897,
+    "deathYear": 1975,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Born in Lahore in British India; later became a Pakistani artist. Included for documented artistic activity in pre-Partition South Asia.",
+    "period": "Colonial Period",
+    "activityStartYear": 1911,
+    "activityEndYear": 1947,
+    "birthplace": {
+      "city": "Lahore",
+      "state": "Punjab",
+      "country": "British India (now Pakistan)"
+    },
+    "activityLocation": {
+      "city": "Lahore",
+      "state": "Punjab",
+      "country": "Pakistan",
+      "lat": 31.5204,
+      "lon": 74.3587,
+      "source": "https://www.islam.museum/en/person/abdur-rahman-chughtai/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Lahore is his documented birthplace and a major centre of his artistic education and professional activity."
+    },
+    "mapLocation": {
+      "lat": 31.5204,
+      "lon": 74.3587
+    },
+    "practice": [
+      "Painting",
+      "Watercolour",
+      "Etching",
+      "Miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.islam.museum/en/person/abdur-rahman-chughtai/",
+      "https://museumsofindia.gov.in/repository/record/ngma_blr-acc-no-00135-459"
+    ],
+    "dataNote": "Chughtai was born in Lahore before Partition and studied at the Mayo School of Arts. His style drew on Mughal and Persian art, miniature painting, and Islamic traditions. His post-Partition Pakistani identity is explicitly retained rather than retrospectively labelling him Indian."
+  },
+  {
+    "id": "artist-075",
+    "wikidataId": null,
+    "name": "Kshitindranath Majumdar",
+    "wikipediaTitle": "Kshitindranath Majumdar",
+    "birthYear": 1891,
+    "deathYear": 1975,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian painter associated with the Bengal School and the artistic circle of Abanindranath Tagore.",
+    "period": "Colonial Period",
+    "activityStartYear": null,
+    "activityEndYear": 1947,
+    "birthplace": {
+      "city": null,
+      "state": "Murshidabad",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00324-4129",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata represents his documented art education and association with the Indian Society of Oriental Art."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Wash technique",
+      "Tempera",
+      "Mythological subjects"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00324-4129"
+    ],
+    "dataNote": "NGMA records Kshitindranath Majumdar's life dates, training under Abanindranath Tagore and Percy Brown, and later role at the Indian Society of Oriental Art. His precise activity start year requires further verification."
+  },
+  {"id": "artist-076",
+    "wikidataId": null,
+    "name": "Mahadev Vishwanath Dhurandhar",
+    "wikipediaTitle": "M. V. Dhurandhar",
+    "birthYear": 1867,
+    "deathYear": 1944,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian artist active in colonial India and associated with the Bombay academic art tradition.",
+    "period": "Colonial Period",
+    "activityStartYear": 1886,
+    "activityEndYear": 1944,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "source": "https://ngmaindia.gov.in/ngma_mumbai_vg-mahadeo-vishwanath-dhurandhar.asp",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Mumbai represents his documented education and professional association with the Sir J. J. School of Art."
+    },
+    "mapLocation": {
+      "lat": 19.0760,
+      "lon": 72.8777
+    },
+    "practice": [
+      "Painting",
+      "Watercolour",
+      "Portraiture",
+      "Illustration",
+      "Drawing",
+      "Poster art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://ngmaindia.gov.in/ngma_mumbai_vg-mahadeo-vishwanath-dhurandhar.asp",
+      "https://ngmaindia.gov.in/pdf/Press-release-of-M-V-dhurandhar-exhibition.pdf"
+    ],
+    "dataNote": "Mahadev Vishwanath Dhurandhar was born in 1867 and died in 1944. He studied at the Sir J. J. School of Art and became known for realistic portraits, landscapes, illustrations, watercolours, and representations of everyday social life. NGMA held a retrospective exhibition of his work."
+  },
+  {
+    "id": "artist-077",
+    "wikidataId": null,
+    "name": "Shaikh Zain ud-Din",
+    "wikipediaTitle": "Shaikh Zain ud-Din",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Painter active in eighteenth-century colonial Bengal, associated with the Patna painting tradition and the Impey commission.",
+    "period": "Colonial Period",
+    "activityStartYear": 1777,
+    "activityEndYear": 1783,
+    "birthplace": {
+      "city": "Patna",
+      "state": "Bihar",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata represents the location of the Impey commission. The Ashmolean documents his association with Lady Impey's natural-history paintings."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Natural history illustration",
+      "Bird illustration",
+      "Animal studies",
+      "Watercolour"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "https://jameelcentre.ashmolean.org/collection/921/object/12926"
+    ],
+    "dataNote": "Shaikh Zain ud-Din was the most prolific of the three painters employed by Lady Impey to produce studies of birds and animals in Calcutta. The Ashmolean documents works from the commission dating to 1777 and describes him as a native of Patna. His birth and death dates are not established in the cited source."
+  },
+  {
+    "id": "artist-078",
+    "wikidataId": null,
+    "name": "Bhawani Das",
+    "wikipediaTitle": "Bhawani Das",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Painter active in eighteenth-century colonial Bengal, associated with the Patna painting tradition and the Impey commission.",
+    "period": "Colonial Period",
+    "activityStartYear": 1777,
+    "activityEndYear": 1783,
+    "birthplace": {
+      "city": "Patna",
+      "state": "Bihar",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata represents the documented location of the Impey commission."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Natural history illustration",
+      "Bird illustration",
+      "Animal studies"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "https://jameelcentre.ashmolean.org/collection/921/object/12926"
+    ],
+    "dataNote": "Bhawani Das was one of the two colleagues of Shaikh Zain ud-Din employed by Lady Impey for natural-history paintings. The Ashmolean attributes one surviving painting in the Impey series to him and identifies him as a native of Patna. The cited source does not establish his birth or death dates."
+  },
+  {
+    "id": "artist-079",
+    "wikidataId": null,
+    "name": "Ram Das",
+    "wikipediaTitle": "Ram Das (Company School painter)",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Painter active in eighteenth-century colonial Bengal, associated with the Patna painting tradition and the Impey commission.",
+    "period": "Colonial Period",
+    "activityStartYear": 1777,
+    "activityEndYear": 1783,
+    "birthplace": {
+      "city": "Patna",
+      "state": "Bihar",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "source": "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Kolkata represents the documented location of the Impey commission."
+    },
+    "mapLocation": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "practice": [
+      "Painting",
+      "Natural history illustration",
+      "Bird illustration",
+      "Animal studies"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jameelcentre.ashmolean.org/collection/7/10230/10264/12926",
+      "https://jameelcentre.ashmolean.org/collection/921/object/12926"
+    ],
+    "dataNote": "Ram Das was employed alongside Shaikh Zain ud-Din and Bhawani Das on Lady Impey's natural-history painting commission. The Ashmolean attributes three surviving paintings from the series to him and identifies him as a native of Patna. His life dates remain unestablished in the cited source."
+  },
+  {
+    "id": "artist-080",
+    "wikidataId": null,
+    "name": "Sewak Ram",
+    "wikipediaTitle": "Sewak Ram",
+    "birthYear": 1770,
+    "deathYear": 1830,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Painter associated with the Patna School of painting in colonial India.",
+    "period": "Colonial Period",
+    "activityStartYear": 1790,
+    "activityEndYear": 1830,
+    "birthplace": {
+      "city": "Murshidabad",
+      "state": "West Bengal",
+      "country": "India"
+    },
+    "activityLocation": {
+      "city": "Patna",
+      "state": "Bihar",
+      "country": "India",
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "source": "https://jameelcentre.ashmolean.org/collection/6980/10198/0/17849",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Patna is the documented centre of his bazaar painting business and artistic activity."
+    },
+    "mapLocation": {
+      "lat": 25.5941,
+      "lon": 85.1376
+    },
+    "practice": [
+      "Painting",
+      "Company School painting",
+      "Watercolour",
+      "Genre painting",
+      "Social documentation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jameelcentre.ashmolean.org/collection/6980/10198/0/17849",
+      "https://ignca.gov.in/Asi_data/2044.pdf"
+    ],
+    "dataNote": "Sewak Ram, dated approximately 1770–1830 by the Ashmolean, came from Murshidabad and established a successful bazaar shop in Patna by the turn of the nineteenth century. His paintings depicted trades, costumes, festivals, and everyday life. He contributed to the development of the Patna School."
+  },
+  {
+    "id": "artist-081",
+    "wikidataId": null,
+    "name": "Ghulam Ali Khan",
+    "wikipediaTitle": "Ghulam Ali Khan",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Painter active in nineteenth-century Delhi under late Mughal and colonial patronage.",
+    "period": "Colonial Period",
+    "activityStartYear": 1810,
+    "activityEndYear": 1840,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "lat": 28.6139,
+      "lon": 77.2090,
+      "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "The Metropolitan Museum publication identifies Ghulam Ali Khan and his circle as active in Delhi between 1810 and 1840."
+    },
+    "mapLocation": {
+      "lat": 28.6139,
+      "lon": 77.2090
+    },
+    "practice": [
+      "Painting",
+      "Company School painting",
+      "Portraiture",
+      "Architectural painting",
+      "Documentary painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf"
+    ],
+    "dataNote": "Ghulam Ali Khan was associated with a circle of painters active in Delhi between approximately 1810 and 1840. The Metropolitan Museum publication discusses their production of architectural, natural-history, occupational, and social-documentary paintings for European patrons. Individual biographical details remain limited."
+  }
+]

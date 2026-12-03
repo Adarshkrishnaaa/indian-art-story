@@ -1,0 +1,608 @@
+[
+  {
+    "id": "artist-052",
+    "wikidataId": null,
+    "name": "Nasiruddin",
+    "wikipediaTitle": "",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Early Modern",
+    "nationalityConnection": "South Asian; documented as a painter at the Mewar court",
+    "period": "Early Modern",
+    "activityStartYear": 1585,
+    "activityEndYear": 1609,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Chawand",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 24.355,
+      "longitude": 73.843,
+      "source": "https://collections.si.edu/search/detail/edanmdm%3Afsg_F1991.1",
+      "verificationStatus": "verified",
+      "locationPrecision": "town",
+      "coordinateNote": "Approximate Chawand town coordinates; Smithsonian identifies this as the place of origin of the 1605 painting."
+    },
+    "mapLocation": {
+      "type": "activity",
+      "city": "Chawand",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 24.355,
+      "longitude": 73.843
+    },
+    "practice": [
+      "Painting",
+      "Miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://collections.si.edu/search/detail/edanmdm%3Afsg_F1991.1",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf"
+    ],
+    "dataNote": "The Smithsonian catalogues a 1605 Chawand Ragamala painting by Nasiruddin. The Met catalogue describes him as active at Chawand between 1585 and 1609. Birth and death dates are not known."
+  },
+  {
+    "id": "artist-053",
+    "wikidataId": null,
+    "name": "Sahibdin",
+    "wikipediaTitle": "",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Early Modern",
+    "nationalityConnection": "South Asian; documented as a painter at the Mewar court",
+    "period": "Early Modern",
+    "activityStartYear": 1628,
+    "activityEndYear": 1655,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 24.5854,
+      "longitude": 73.7125,
+      "source": "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Udaipur city-centre coordinates; the Met identifies Udaipur as his activity location."
+    },
+    "mapLocation": {
+      "type": "activity",
+      "city": "Udaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "latitude": 24.5854,
+      "longitude": 73.7125
+    },
+    "practice": [
+      "Painting",
+      "Miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://resources.metmuseum.org/resources/metpublications/pdf/Wonder_of_the_Age_Master_Painters_of_India_1100_1900.pdf",
+      "https://www.metmuseum.org/art/collection/search/38027"
+    ],
+    "dataNote": "The Met identifies Sahibdin as active at Udaipur ca. 1628–55 and notes that his career is known through inscriptions on paintings. Birth and death dates are not securely recorded."
+  },
+  {
+    "id": "artist-054",
+    "wikidataId": null,
+    "name": "Basawan",
+    "wikipediaTitle": "",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Early Modern",
+    "nationalityConnection": "Indian; documented as a painter in the Mughal imperial atelier",
+    "period": "Early Modern",
+    "activityStartYear": 1564,
+    "activityEndYear": 1598,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "latitude": 27.1767,
+      "longitude": 78.0081,
+      "source": "https://www.metmuseum.org/de/met-publications/wonder-of-the-age-master-painters-of-india-1100-1900",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "The Met catalogue associates Basawan with the Mughal court at Delhi; Agra is a provisional geographic proxy, not a verified personal activity address."
+    },
+    "mapLocation": {
+      "type": "activity",
+      "city": "Delhi–Agra Mughal court",
+      "state": "North India",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://www.metmuseum.org/de/met-publications/wonder-of-the-age-master-painters-of-india-1100-1900",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region"
+    },
+    "practice": [
+      "Painting",
+      "Miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.metmuseum.org/de/met-publications/wonder-of-the-age-master-painters-of-india-1100-1900"
+    ],
+    "dataNote": "The Met publication identifies works attributed to Basawan in the Akbar-period Mughal atelier. The location is represented broadly as the Delhi–Agra court region; exact working location for each dated work should be checked before treating the coordinates as definitive."
+  },
+  {
+    "id": "artist-055",
+    "wikidataId": null,
+    "name": "Manohar",
+    "wikipediaTitle": "",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Early Modern",
+    "nationalityConnection": "Indian; documented as a painter in the Mughal imperial atelier",
+    "period": "Early Modern",
+    "activityStartYear": 1581,
+    "activityEndYear": 1625,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Mughal court, North India",
+      "state": "North India",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://www.islam.museum/en/person/manohar-painter/",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "Regional proxy only; the source documents a Mughal court career, not a single fixed studio location."
+    },
+    "mapLocation": {
+      "type": "activity",
+      "city": "Mughal court, North India",
+      "state": "North India",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209
+    },
+    "practice": [
+      "Painting",
+      "Miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.islam.museum/en/person/manohar-painter/"
+    ],
+    "dataNote": "The Islam Museum's biography, drawing on specialist catalogue scholarship, describes Manohar as the son of Basawan and documents a career spanning at least four decades from the early 1580s to the 1620s. The map point is a broad regional proxy."
+  },
+  {"id": "artist-056",
+    "wikidataId": null,
+    "name": "Chikka Hampa",
+    "wikipediaTitle": "Chikka_Hampa",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 1100,
+    "activityEndYear": 1120,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Belur is the documented work context for Chikka Hampa; this is not a birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Coordinates identify Belur/Chennakeshava temple as the documented site of the sculptural work, not the artist's birthplace.",
+      "type": "activity"
+    },
+    "practice": [
+      "Sculpture",
+      "Temple art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3"
+    ],
+    "dataNote": "Named among the sculptors whose signatures occur at the Chennakeshava temple, Belur. The Mysore Gazetteer states that he made images in the mandapa of the Vijaya-Narayana temple built under Hoysala Vishnuvardhana. The record maps the documented work site, not a birthplace."
+  },
+  {
+    "id": "artist-057",
+    "wikidataId": null,
+    "name": "Malliyanna",
+    "wikipediaTitle": "Malliyanna",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 1100,
+    "activityEndYear": 1120,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Belur is the documented work context for Malliyanna; this is not a birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Coordinates identify Belur/Chennakeshava temple as the documented site of the sculptural work, not the artist's birthplace.",
+      "type": "activity"
+    },
+    "practice": [
+      "Sculpture",
+      "Temple art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3"
+    ],
+    "dataNote": "The Mysore Gazetteer records Malliyanna's signature at Belur and identifies him as an artist of the Hoysala ruler Tribhuvanamalla/Vishnuvardhana. The map point represents the documented temple-work context, not a birthplace."
+  },
+  {
+    "id": "artist-058",
+    "wikidataId": null,
+    "name": "Mayina",
+    "wikipediaTitle": "Mayina",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 1100,
+    "activityEndYear": 1120,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Belur is the documented work context for Mayina; this is not a birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Coordinates identify Belur/Chennakeshava temple as the documented site of the sculptural work, not the artist's birthplace.",
+      "type": "activity"
+    },
+    "practice": [
+      "Sculpture",
+      "Temple art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3"
+    ],
+    "dataNote": "Listed in the Mysore Gazetteer among sculptors whose signatures occur on the Belur temple (1117 CE). No secure biography or individual activity dates are supplied; the date range is a contextual estimate based on the dated temple."
+  },
+  {
+    "id": "artist-059",
+    "wikidataId": null,
+    "name": "Kumara Machari",
+    "wikipediaTitle": "Kumara_Machari",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 1100,
+    "activityEndYear": 1120,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Belur is the documented work context for Kumara Machari; this is not a birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Coordinates identify Belur/Chennakeshava temple as the documented site of the sculptural work, not the artist's birthplace.",
+      "type": "activity"
+    },
+    "practice": [
+      "Sculpture",
+      "Temple art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3"
+    ],
+    "dataNote": "Listed in the Mysore Gazetteer among sculptors whose signatures occur on the Belur temple (1117 CE). No secure biography or individual activity dates are supplied; the date range is a contextual estimate based on the dated temple."
+  },
+  {
+    "id": "artist-060",
+    "wikidataId": null,
+    "name": "Padari Malloja",
+    "wikipediaTitle": "Padari_Malloja",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 1100,
+    "activityEndYear": 1120,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Belur is the documented work context for Padari Malloja; this is not a birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Belur",
+      "state": "Karnataka",
+      "country": "India",
+      "lat": 13.1627,
+      "lon": 75.8629,
+      "source": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3",
+      "verificationStatus": "verified",
+      "locationPrecision": "temple-town",
+      "coordinateNote": "Coordinates identify Belur/Chennakeshava temple as the documented site of the sculptural work, not the artist's birthplace.",
+      "type": "activity"
+    },
+    "practice": [
+      "Sculpture",
+      "Temple art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/33176/GIPE-019420.pdf?isAllowed=y&sequence=3"
+    ],
+    "dataNote": "Listed among sculptors associated with the Belur temple in the Mysore Gazetteer. The source provides a kinship note and an honorific, but no secure personal chronology; the activity range is contextual to the temple's early twelfth-century work."
+  },
+  {
+    "id": "artist-061",
+    "wikidataId": null,
+    "name": "Dhiman",
+    "wikipediaTitle": "Dhiman (artist)",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 800,
+    "activityEndYear": 900,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Varendra region (approximate)",
+      "state": "North Bengal",
+      "country": "Historical Bengal region",
+      "lat": 25.0,
+      "lon": 89.0,
+      "source": "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "Broad regional locator only; not a verified workshop or birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Varendra region (approximate)",
+      "state": "North Bengal",
+      "country": "Historical Bengal region",
+      "lat": 25.0,
+      "lon": 89.0,
+      "source": "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "Broad regional locator only; not a verified workshop or birthplace coordinate.",
+      "type": "activity"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Metalwork"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "https://ignca.gov.in/Asi_data/23029.pdf"
+    ],
+    "dataNote": "Taranatha's later account associates Dhiman with Varendra/North Bengal and describes him as working in painting, stone and metal. This attribution is retrospective and should not be treated as equivalent to a contemporary signed object or inscription. Regional pin intentionally remains needs-review."
+  },
+  {
+    "id": "artist-062",
+    "wikidataId": null,
+    "name": "Vitapala",
+    "wikipediaTitle": "Vitapala",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Medieval",
+    "activityStartYear": 800,
+    "activityEndYear": 900,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Varendra region (approximate)",
+      "state": "North Bengal",
+      "country": "Historical Bengal region",
+      "lat": 25.0,
+      "lon": 89.0,
+      "source": "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "Broad regional locator only; not a verified workshop or birthplace coordinate."
+    },
+    "mapLocation": {
+      "city": "Varendra region (approximate)",
+      "state": "North Bengal",
+      "country": "Historical Bengal region",
+      "lat": 25.0,
+      "lon": 89.0,
+      "source": "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "region",
+      "coordinateNote": "Broad regional locator only; not a verified workshop or birthplace coordinate.",
+      "type": "activity"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Metalwork"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://en.banglapedia.org/index.php?title=Pala_Painting",
+      "https://ignca.gov.in/Asi_data/23029.pdf"
+    ],
+    "dataNote": "Taranatha's later account names Vitapala (also rendered Bitpalo/Vitapalo), son of Dhiman, as an artist associated with the Pala period. The historical attribution and regional association require specialist corroboration; regional pin intentionally remains needs-review."
+  },
+  {
+    "id": "artist-063",
+    "wikidataId": null,
+    "name": "Govardhan",
+    "wikipediaTitle": "Govardhan (Mughal painter)",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Modern",
+    "activityStartYear": 1596,
+    "activityEndYear": 1645,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Mughal imperial atelier (North India; exact city not established here)",
+      "state": "North India",
+      "country": "India",
+      "lat": 0,
+      "lon": 0,
+      "source": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "unspecified-region",
+      "coordinateNote": "No map coordinate should be plotted: the source supports Mughal court/atelier association, not a single city."
+    },
+    "mapLocation": null,
+    "practice": [
+      "Painting",
+      "Mughal miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.islam.museum/en/person/govardhan-painter/",
+      "https://www.metmuseum.org/art/collection/search/451258"
+    ],
+    "dataNote": "Govardhan is documented as a Mughal painter; a 1609 album page identifies his courtly background, and a Met folio is inscribed as his work. The activity range is a scholarly catalogue estimate. No birthplace or single working city is asserted."
+  },
+  {
+    "id": "artist-064",
+    "wikidataId": null,
+    "name": "Daulat",
+    "wikipediaTitle": "Daulat (Mughal painter)",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Modern",
+    "activityStartYear": 1597,
+    "activityEndYear": 1630,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Mughal imperial atelier (North India; exact city not established here)",
+      "state": "North India",
+      "country": "India",
+      "lat": 0,
+      "lon": 0,
+      "source": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "unspecified-region",
+      "coordinateNote": "No map coordinate should be plotted: the source supports Mughal court/atelier association, not a single city."
+    },
+    "mapLocation": null,
+    "practice": [
+      "Painting",
+      "Mughal miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.islam.museum/en/person/daulat-painter/"
+    ],
+    "dataNote": "Daulat's earliest known work is a page of the Delhi Babur-nama dated about 1597; he later contributed to Mughal albums and portraiture. This record does not infer a birthplace or a single city of residence."
+  },
+  {
+    "id": "artist-065",
+    "wikidataId": null,
+    "name": "Bichitr",
+    "wikipediaTitle": "Bichitr (Mughal painter)",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Historical artist associated with the Indian subcontinent; classification based on documented artistic activity, not inferred identity.",
+    "period": "Early Modern",
+    "activityStartYear": 1615,
+    "activityEndYear": 1640,
+    "birthplace": null,
+    "activityLocation": {
+      "city": "Mughal imperial atelier (North India; exact city not established here)",
+      "state": "North India",
+      "country": "India",
+      "lat": 0,
+      "lon": 0,
+      "source": "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "unspecified-region",
+      "coordinateNote": "No map coordinate should be plotted: the source supports Mughal court/atelier association, not a single city."
+    },
+    "mapLocation": null,
+    "practice": [
+      "Painting",
+      "Mughal miniature painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.islam.museum/en/person/bichitr/",
+      "https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600"
+    ],
+    "dataNote": "Bichitr's securely attributable works and self-portrait are discussed in scholarship; the 1615–20 date is an estimate for a self-portrait, not a birth date. No birthplace or single working city is asserted."
+  }
+]
+

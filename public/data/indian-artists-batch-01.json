@@ -1,0 +1,792 @@
+[
+  {
+    "id": "artist-024",
+    "wikidataId": null,
+    "name": "Raja Ravi Varma",
+    "wikipediaTitle": "Raja_Ravi_Varma",
+    "birthYear": 1848,
+    "deathYear": 1906,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Kilimanoor",
+      "state": "Kerala",
+      "country": "India",
+      "latitude": 8.763,
+      "longitude": 76.99,
+      "source": "https://rajaravivarmaartgallery.kerala.gov.in/about",
+      "verificationStatus": "verified",
+      "locationPrecision": "town",
+      "coordinateNote": "Approximate town-centre coordinates"
+    },
+    "practice": [
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://rajaravivarmaartgallery.kerala.gov.in/about",
+      "https://ngmaindia.gov.in/sh-jamini-roy.asp"
+    ],
+    "featuredWorks": [
+  {
+    "title": "Malabar Beauty",
+    "year": "Before 1906",
+    "medium": "Oil on canvas",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Malabar_Beauty%2C_by_Raja_Ravi_Varma.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malabar_Beauty,_by_Raja_Ravi_Varma.jpg",
+    "institution": "Wikimedia Commons",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Raja Ravi Varma (1848–1906)",
+    "verificationStatus": "verified"
+  }
+],
+    "dataNote": "Birthplace and life dates supported by Raja Ravi Varma Art Gallery, Government of Kerala; coordinates are approximate town-centre coordinates."
+  },
+  {
+    "id": "artist-025",
+    "wikidataId": null,
+    "name": "Abanindranath Tagore",
+    "wikipediaTitle": "Abanindranath_Tagore",
+    "birthYear": 1871,
+    "deathYear": 1951,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Jorasanko, Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.581,
+      "longitude": 88.361,
+      "source": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00081-353",
+      "verificationStatus": "verified",
+      "locationPrecision": "neighbourhood",
+      "coordinateNote": "Approximate Jorasanko neighbourhood coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Illustration"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00081-353",
+      "https://ngmaindia.gov.in/sh-jamini-roy.asp"
+    ],
+    "dataNote": "NGMA identifies Jorasanko in Kolkata as his family home/birth context; neighbourhood coordinates are approximate."
+  },
+  {
+    "id": "artist-026",
+    "wikidataId": null,
+    "name": "Nandalal Bose",
+    "wikipediaTitle": "Nandalal_Bose",
+    "birthYear": 1882,
+    "deathYear": 1966,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Kharagpur",
+      "state": "Bihar (historical); present-day Bihar",
+      "country": "India",
+      "latitude": 25.119,
+      "longitude": 86.555,
+      "source": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-05469-7715",
+      "verificationStatus": "verified",
+      "locationPrecision": "town",
+      "coordinateNote": "Approximate Kharagpur, Bihar town-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Printmaking",
+      "Illustration"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-05469-7715",
+      "https://ngmaindia.gov.in/pdf/The-NGMA-ART-JOURNAL.pdf"
+    ],
+    "dataNote": "NGMA records Kharagpur, Monghyr District, Bihar; do not confuse this with Kharagpur in West Bengal."
+  },
+  {
+    "id": "artist-027",
+    "wikidataId": null,
+    "name": "Jamini Roy",
+    "wikipediaTitle": "Jamini_Roy",
+    "birthYear": 1887,
+    "deathYear": 1972,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Beliatore",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 23.33,
+      "longitude": 87.22,
+      "source": "https://www.wbtourism.gov.in/legends-view-byId/63e0ac4150952a1a1b0e9605/JAMINI%20ROY%20%281887-1972%29",
+      "verificationStatus": "verified",
+      "locationPrecision": "village",
+      "coordinateNote": "Approximate village-centre coordinates"
+    },
+    "practice": [
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.wbtourism.gov.in/legends-view-byId/63e0ac4150952a1a1b0e9605/JAMINI%20ROY%20%281887-1972%29"
+    ],
+    "dataNote": "Birth village and dates supported by West Bengal Tourism; coordinates approximate."
+  },
+  {
+    "id": "artist-028",
+    "wikidataId": null,
+    "name": "Rabindranath Tagore",
+    "wikipediaTitle": "Rabindranath_Tagore",
+    "birthYear": 1861,
+    "deathYear": 1941,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Jorasanko, Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.581,
+      "longitude": 88.361,
+      "source": "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/",
+      "verificationStatus": "verified",
+      "locationPrecision": "neighbourhood",
+      "coordinateNote": "Approximate Jorasanko neighbourhood coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Poetry",
+      "Writing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+    ],
+    "dataNote": "Included for his visual-art practice as well as literary work; coordinates represent Jorasanko neighbourhood."
+  },
+  {
+    "id": "artist-029",
+    "wikidataId": null,
+    "name": "Gaganendranath Tagore",
+    "wikipediaTitle": "Gaganendranath_Tagore",
+    "birthYear": 1867,
+    "deathYear": 1938,
+    "artistCategory": "Historical",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Jorasanko, Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.581,
+      "longitude": 88.361,
+      "source": "https://ngmaindia.gov.in/sh-jamini-roy.asp",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "neighbourhood",
+      "coordinateNote": "Jorasanko family association; confirm exact birth location before treating as a verified birthplace"
+    },
+    "practice": [
+      "Painting",
+      "Cartooning",
+      "Illustration"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://ngmaindia.gov.in/sh-jamini-roy.asp"
+    ],
+    "dataNote": "NGMA provides life dates; Jorasanko is the Tagore family context, but exact birthplace needs a stronger biographical source."
+  },
+  {
+    "id": "artist-030",
+    "wikidataId": null,
+    "name": "Benode Behari Mukherjee",
+    "wikipediaTitle": "Benode_Behari_Mukherjee",
+    "birthYear": 1904,
+    "deathYear": 1980,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Behala, Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.49,
+      "longitude": 88.29,
+      "source": "https://www.tuliresearchcentre.org/b-b-mukherjee/research-centre/all/osians-indian-modern-and-contemporary-art-and-craft-21-march-2009-mumbai-auction-catalogue",
+      "verificationStatus": "verified",
+      "locationPrecision": "neighbourhood",
+      "coordinateNote": "Approximate Behala neighbourhood coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Mural",
+      "Drawing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.tuliresearchcentre.org/b-b-mukherjee/research-centre/all/osians-indian-modern-and-contemporary-art-and-craft-21-march-2009-mumbai-auction-catalogue",
+      "https://ngmaindia.gov.in/sh-jamini-roy.asp"
+    ],
+    "dataNote": "Tuli Research Centre gives 7 February 1904 and Behala, Calcutta; some secondary sources differ on the exact year, so retain source attribution."
+  },
+  {
+    "id": "artist-031",
+    "wikidataId": null,
+    "name": "Ramkinkar Baij",
+    "wikipediaTitle": "Ramkinkar_Baij",
+    "birthYear": 1906,
+    "deathYear": 1980,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Bankura",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 23.2324,
+      "longitude": 87.0786,
+      "source": "https://ngmaindia.gov.in/virtual-tour-of-ramkinkar-baij.asp",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Bankura city-centre coordinates; NGMA gives Bankura as birthplace region"
+    },
+    "practice": [
+      "Sculpture",
+      "Painting",
+      "Graphic Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://ngmaindia.gov.in/virtual-tour-of-ramkinkar-baij.asp"
+    ],
+    "dataNote": "NGMA confirms birth in Bankura, West Bengal; city coordinates are approximate."
+  },
+  {
+    "id": "artist-032",
+    "wikidataId": null,
+    "name": "Amrita Sher-Gil",
+    "wikipediaTitle": "Amrita_Sher-Gil",
+    "birthYear": 1913,
+    "deathYear": 1941,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian-Hungarian; transnational",
+    "birthplace": {
+      "city": "Budapest",
+      "state": "Budapest",
+      "country": "Hungary",
+      "latitude": 47.4979,
+      "longitude": 19.0402,
+      "source": "https://www.labiennale.org/en/art/2024/portraits/amrita-sher-gil",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Budapest city-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Drawing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.labiennale.org/en/art/2024/portraits/amrita-sher-gil"
+    ],
+    "dataNote": "Born in Budapest; included under the Indian artist scope because of her Indian artistic identity and career, not because she was born in India."
+  },
+  {
+    "id": "artist-033",
+    "wikidataId": null,
+    "name": "M. F. Husain",
+    "wikipediaTitle": "M._F._Husain",
+    "birthYear": 1915,
+    "deathYear": 2011,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Pandharpur",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 17.6792,
+      "longitude": 75.3301,
+      "source": "https://www.knma.org/pages/mf-husain-the-rooted-nomad/biography.html",
+      "verificationStatus": "verified",
+      "locationPrecision": "town",
+      "coordinateNote": "Approximate Pandharpur town-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Film"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.knma.org/pages/mf-husain-the-rooted-nomad/biography.html"
+    ],
+    "dataNote": "Birthplace and date supported by Kiran Nadar Museum of Art timeline."
+  },
+  {
+    "id": "artist-034",
+    "wikidataId": null,
+    "name": "F. N. Souza",
+    "wikipediaTitle": "F._N._Souza",
+    "birthYear": 1924,
+    "deathYear": 2002,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian; Goan",
+    "birthplace": {
+      "city": "Saligao",
+      "state": "Goa",
+      "country": "India",
+      "latitude": 15.545,
+      "longitude": 73.789,
+      "source": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582707721",
+      "verificationStatus": "verified",
+      "locationPrecision": "village",
+      "coordinateNote": "Approximate Saligao village-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Writing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/582707721"
+    ],
+    "dataNote": "Oxford Dictionary of National Biography gives Saligao, Goa, and 12 April 1924."
+  },
+  {
+    "id": "artist-035",
+    "wikidataId": null,
+    "name": "H. A. Gade",
+    "wikipediaTitle": "H._A._Gade",
+    "birthYear": 1917,
+    "deathYear": 2001,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 20.9374,
+      "longitude": 77.7796,
+      "source": "https://jnaf.org/artist/h-a-gade/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Amravati city-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Landscape Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jnaf.org/artist/h-a-gade/",
+      "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00959-4096"
+    ],
+    "dataNote": "JNAF and NGMA sources support Amravati, Maharashtra, and 1917."
+  },
+  {
+    "id": "artist-036",
+    "wikidataId": null,
+    "name": "K. H. Ara",
+    "wikipediaTitle": "K._H._Ara",
+    "birthYear": 1914,
+    "deathYear": 1985,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Bolarum, Secunderabad",
+      "state": "Telangana (present-day)",
+      "country": "India",
+      "latitude": 17.504,
+      "longitude": 78.507,
+      "source": "https://theory.tifr.res.in/bombay/leisure/art/kh-ara.html",
+      "verificationStatus": "verified",
+      "locationPrecision": "locality",
+      "coordinateNote": "Approximate Bolarum locality coordinates"
+    },
+    "practice": [
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://theory.tifr.res.in/bombay/leisure/art/kh-ara.html"
+    ],
+    "dataNote": "TIFR biography gives Bolarum near Secunderabad and dates 1914–1985."
+  },
+  {
+    "id": "artist-037",
+    "wikidataId": null,
+    "name": "S. H. Raza",
+    "wikipediaTitle": "S._H._Raza",
+    "birthYear": 1922,
+    "deathYear": 2016,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian; lived and worked in France",
+    "birthplace": {
+      "city": "Babaria, Kakaiya, Narsinghpur district",
+      "state": "Madhya Pradesh",
+      "country": "India",
+      "latitude": null,
+      "longitude": null,
+      "source": "https://razacatalogueraisonne.com/biography",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "village",
+      "coordinateNote": "Do not map until village coordinates are reliably geocoded"
+    },
+    "practice": [
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://razacatalogueraisonne.com/biography"
+    ],
+    "dataNote": "Raza Catalogue Raisonné gives the village and district; precise coordinates intentionally omitted pending geocoding."
+  },
+  {
+    "id": "artist-038",
+    "wikidataId": null,
+    "name": "Zarina",
+    "wikipediaTitle": "Zarina_(artist)",
+    "birthYear": 1937,
+    "deathYear": 2020,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian-born; diaspora artist based in the United States",
+    "birthplace": {
+      "city": "Aligarh",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "latitude": 27.8974,
+      "longitude": 78.088,
+      "source": "https://www.guggenheim.org/artwork/artist/zarina",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Aligarh city-centre coordinates"
+    },
+    "practice": [
+      "Printmaking",
+      "Sculpture",
+      "Drawing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.guggenheim.org/artwork/artist/zarina",
+      "https://hammer.ucla.edu/exhibitions/2012/zarina-paper-like-skin"
+    ],
+    "dataNote": "Guggenheim confirms Aligarh and 1937–2020; artist preferred the name Zarina."
+  },
+  {
+    "id": "artist-039",
+    "wikidataId": null,
+    "name": "Nalini Malani",
+    "wikipediaTitle": "Nalini_Malani",
+    "birthYear": 1946,
+    "deathYear": null,
+    "artistCategory": "Modern and Contemporary",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Karachi",
+      "state": "Sindh (historical British India)",
+      "country": "Pakistan (present-day)",
+      "latitude": 24.8607,
+      "longitude": 67.0011,
+      "source": "https://www.kyotoprize.org/en/laureates/nalini_malani/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Karachi city-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Video Art",
+      "Installation",
+      "Performance"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.kyotoprize.org/en/laureates/nalini_malani/",
+      "https://www.sharjahart.org/en/people/details/malani-nalini"
+    ],
+    "dataNote": "Born in Karachi in 1946, then British India; present-day country is Pakistan. Do not label her birthplace as India."
+  },
+  {
+    "id": "artist-040",
+    "wikidataId": null,
+    "name": "Gogi Saroj Pal",
+    "wikipediaTitle": "Gogi_Saroj_Pal",
+    "birthYear": 1945,
+    "deathYear": 2024,
+    "artistCategory": "Modern and Contemporary",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Neoli",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "latitude": null,
+      "longitude": null,
+      "source": "https://jnaf.org/artist/gogi-saroj-pal/",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "town",
+      "coordinateNote": "Coordinates omitted pending reliable geocoding of Neoli"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Installation",
+      "Printmaking",
+      "Textile Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jnaf.org/artist/gogi-saroj-pal/",
+      "https://www.saraswati.foundation/artists/gogi-saroj-pal"
+    ],
+    "dataNote": "JNAF gives Neoli, Uttar Pradesh, and 1945; coordinates intentionally omitted pending geocoding."
+  },
+  {
+    "id": "artist-041",
+    "wikidataId": null,
+    "name": "Mrinalini Mukherjee",
+    "wikipediaTitle": "Mrinalini_Mukherjee",
+    "birthYear": 1949,
+    "deathYear": 2015,
+    "artistCategory": "Modern and Contemporary",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://www.ishara.org/artists/mrinalini-mukherjee/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Mumbai city-centre coordinates"
+    },
+    "practice": [
+      "Sculpture",
+      "Fibre Art",
+      "Ceramics"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.ishara.org/artists/mrinalini-mukherjee/"
+    ],
+    "dataNote": "Ishara Arts confirms born in Mumbai and dates 1949–2015."
+  },
+  {
+    "id": "artist-042",
+    "wikidataId": null,
+    "name": "Bhuri Bai",
+    "wikipediaTitle": "Bhuri_Bai",
+    "birthYear": null,
+    "deathYear": null,
+    "artistCategory": "Contemporary",
+    "nationalityConnection": "Indian; Bhil artist",
+    "birthplace": {
+      "city": "Pitol",
+      "state": "Madhya Pradesh",
+      "country": "India",
+      "latitude": null,
+      "longitude": null,
+      "source": "https://imp-art.org/articles/bhuri-bai/",
+      "verificationStatus": "needs-review",
+      "locationPrecision": "village",
+      "coordinateNote": "Coordinates omitted pending precise identification of Pithol/Pitol locality"
+    },
+    "practice": [
+      "Bhil Painting",
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://imp-art.org/articles/bhuri-bai/",
+      "https://ignca.gov.in/divisionss/janapada-sampada/tribal-art-culture/bhil-artists-of-madhya-pradesh-and-rajasthan/bhuri-bai-of-pitol/"
+    ],
+    "dataNote": "IMP Art records birth in Pithol, Jhabua district; IGNCA documents Bhuri Bai of Pitol. The cited sources do not establish a reliable birth year, so it is left null pending verification."
+  },
+  {
+    "id": "artist-043",
+    "wikidataId": null,
+    "name": "Rina Banerjee",
+    "wikipediaTitle": "Rina_Banerjee",
+    "birthYear": 1963,
+    "deathYear": null,
+    "artistCategory": "Contemporary",
+    "nationalityConnection": "Indian-born; diaspora artist based in the United States",
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://art.state.gov/personnel/rina_banarjee/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Kolkata city-centre coordinates"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation",
+      "Painting",
+      "Mixed Media"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://art.state.gov/personnel/rina_banarjee/",
+      "https://www.espacelouisvuittontokyo.com/en/past/banerjee/detail"
+    ],
+    "dataNote": "U.S. Department of State confirms born in Calcutta in 1963."
+  },
+  {
+    "id": "artist-044",
+    "wikidataId": null,
+    "name": "Bharti Kher",
+    "wikipediaTitle": "Bharti_Kher",
+    "birthYear": 1969,
+    "deathYear": null,
+    "artistCategory": "Contemporary",
+    "nationalityConnection": "British-born artist of Indian heritage; diaspora",
+    "birthplace": {
+      "city": "London",
+      "state": "England",
+      "country": "United Kingdom",
+      "latitude": 51.5072,
+      "longitude": -0.1276,
+      "source": "https://www.gardnermuseum.org/experience/contemporary-art/artists/kher-bharti",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate London city-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Installation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.gardnermuseum.org/experience/contemporary-art/artists/kher-bharti",
+      "https://www.publicartfund.org/artists/view/bharti-kher/"
+    ],
+    "dataNote": "Born in England in 1969; included because of her Indian heritage and artistic engagement, not because she was born in India."
+  },
+  {
+    "id": "artist-045",
+    "wikidataId": null,
+    "name": "Tyeb Mehta",
+    "wikipediaTitle": "Tyeb_Mehta",
+    "birthYear": 1925,
+    "deathYear": 2009,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Kapadvanj",
+      "state": "Gujarat",
+      "country": "India",
+      "latitude": 23.023,
+      "longitude": 73.07,
+      "source": "https://jnaf.org/artist/tyeb-mehta/",
+      "verificationStatus": "verified",
+      "locationPrecision": "town",
+      "coordinateNote": "Approximate Kapadvanj town-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Film"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jnaf.org/artist/tyeb-mehta/",
+      "https://www.tyebmehtafoundation.org/the-artist/"
+    ],
+    "dataNote": "JNAF and Tyeb Mehta Foundation support Kapadvanj and 1925–2009."
+  },
+  {
+    "id": "artist-046",
+    "wikidataId": null,
+    "name": "V. S. Gaitonde",
+    "wikipediaTitle": "V._S._Gaitonde",
+    "birthYear": 1924,
+    "deathYear": 2001,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 21.1458,
+      "longitude": 79.0882,
+      "source": "https://jnaf.org/artist/v-s-gaitonde/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Nagpur city-centre coordinates"
+    },
+    "practice": [
+      "Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jnaf.org/artist/v-s-gaitonde/",
+      "https://www.vadehraart.com/artists/40-v.s.-gaitonde/"
+    ],
+    "dataNote": "JNAF and Vadehra Art Gallery confirm Nagpur and 1924–2001."
+  },
+  {
+    "id": "artist-047",
+    "wikidataId": null,
+    "name": "Pilloo Pochkhanawala",
+    "wikipediaTitle": "Pilloo_Pochkhanawala",
+    "birthYear": 1923,
+    "deathYear": 1985,
+    "artistCategory": "Modern",
+    "nationalityConnection": "Indian",
+    "birthplace": {
+      "city": "Mumbai (then Bombay)",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://www.tuliresearchcentre.org/pilloo-pochkhanawala/research-centre/archive",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Mumbai city-centre coordinates"
+    },
+    "practice": [
+      "Sculpture"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.tuliresearchcentre.org/pilloo-pochkhanawala/research-centre/archive"
+    ],
+    "dataNote": "Tuli Research Centre gives 1 April 1923, Bombay, and death in 1985."
+  },
+  {
+    "id": "artist-048",
+    "wikidataId": null,
+    "name": "Krishen Khanna",
+    "wikipediaTitle": "Krishen_Khanna",
+    "birthYear": 1925,
+    "deathYear": null,
+    "artistCategory": "Modern and Contemporary",
+    "nationalityConnection": "Indian; born in pre-Partition Punjab (present-day Pakistan)",
+    "birthplace": {
+      "city": "Lyallpur (now Faisalabad)",
+      "state": "Punjab (historical)",
+      "country": "Pakistan (present-day)",
+      "latitude": 31.418,
+      "longitude": 73.079,
+      "source": "https://artandbeyond.gallery/artists/84-krishen-khanna/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city",
+      "coordinateNote": "Approximate Faisalabad city-centre coordinates"
+    },
+    "practice": [
+      "Painting",
+      "Drawing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://artandbeyond.gallery/artists/84-krishen-khanna/biography/"
+    ],
+    "dataNote": "Born in Lyallpur, now Faisalabad, Pakistan; this reflects the historical geography at birth."
+  }
+]

@@ -1,0 +1,685 @@
+[
+  {
+    "id": "artist-001",
+    "name": "Jitish Kallat",
+    "wikipediaTitle": "Jitish_Kallat",
+    "birthYear": 1974,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://jitishkallat.com/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Photography",
+      "Drawing",
+      "Installation",
+      "Sculpture"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://jitishkallat.com/biography/",
+      "https://jnaf.org/artist/jitish-kallat/"
+    ],
+    "featuredWorks": [
+      {
+        "title": "Here After Here After Here",
+        "year": "2018",
+        "medium": "Public art installation; photograph",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockerau%20-%20here%20after%20here%20after%20here%20-%20Jitish%20Kallat.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockerau_-_here_after_here_after_here_-_Jitish_Kallat.jpg",
+        "institution": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Haeferl",
+        "verificationStatus": "verified",
+        "dataNote": "Photograph of the public artwork in Stockerau, Austria. The image is freely licensed; credit the photographer Haeferl."
+      }
+    ]
+  },
+  {
+    "id": "artist-002",
+    "name": "Anish Kapoor",
+    "wikipediaTitle": "Anish_Kapoor",
+    "birthYear": 1954,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://anishkapoor.com/biography",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation",
+      "Public Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://anishkapoor.com/biography"
+    ],
+    "featuredWorks": [
+      {
+        "title": "Dismemberment, Site 1",
+        "year": "Photographed 2014",
+        "medium": "Outdoor sculpture; photograph",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anish%20Kapoor%20sculpture.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anish_Kapoor_sculpture.jpg",
+        "institution": "Wikimedia Commons",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "attribution": "Andym5855",
+        "verificationStatus": "verified",
+        "dataNote": "The Commons file identifies the sculpture as Dismemberment, Site 1. The image is a photograph by Andym5855, originally shared on Flickr."
+      }
+    ]
+  },
+  {
+    "id": "artist-003",
+    "name": "Pushpamala N",
+    "wikipediaTitle": "Pushpamala_N",
+    "birthYear": 1956,
+    "birthplace": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "source": "https://www.pushpamala.com/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Photography",
+      "Sculpture",
+      "Video",
+      "Performance"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.pushpamala.com/biography/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-004",
+    "name": "Ravinder Reddy",
+    "wikipediaTitle": "Ravinder_Reddy",
+    "birthYear": 1956,
+    "birthplace": {
+      "city": "Suryapet",
+      "state": "Telangana",
+      "country": "India",
+      "latitude": 17.14,
+      "longitude": 79.62,
+      "source": "https://www.vadehraart.com/artists/64-ravinder-reddy/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.vadehraart.com/artists/64-ravinder-reddy/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-005",
+    "name": "Atul Dodiya",
+    "wikipediaTitle": "Atul_Dodiya",
+    "birthYear": 1959,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://www.vadehraart.com/artists/38-atul-dodiya",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Mixed Media",
+      "Installation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.vadehraart.com/artists/38-atul-dodiya",
+      "https://jnaf.org/artist/atul-dodiya/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-006",
+    "name": "Dayanita Singh",
+    "wikipediaTitle": "Dayanita_Singh",
+    "birthYear": 1961,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://dayanitasingh.in/about/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Photography",
+      "Artist Books",
+      "Installation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://dayanitasingh.in/about/"
+    ],
+    "featuredWorks": [
+      {
+        "title": "Book Museum (installation view)",
+        "year": "Photographed 2014",
+        "medium": "Artist-book / photographic installation; installation view",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dayanita%20singh%20book%20museum%2012.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dayanita_singh_book_museum_12.JPG",
+        "institution": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Nomu420",
+        "verificationStatus": "verified",
+        "dataNote": "Commons description identifies Dayanita Singh at the National Museum, New Delhi. Use as an installation-view image, not as a reproduction of a specific photograph from her series."
+      }
+    ]
+  },
+  {
+    "id": "artist-007",
+    "name": "Sudarshan Shetty",
+    "wikipediaTitle": "Sudarshan_Shetty",
+    "birthYear": 1961,
+    "birthplace": {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "latitude": 12.9141,
+      "longitude": 74.856,
+      "source": "https://www.templon.com/artists/sudarshan-shetty-2/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation",
+      "Video",
+      "Mixed Media"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.templon.com/artists/sudarshan-shetty-2/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-008",
+    "name": "Amar Kanwar",
+    "wikipediaTitle": "Amar_Kanwar",
+    "birthYear": 1964,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://www.guggenheim.org/artwork/artist/amar-kanwar",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Film",
+      "Video Art",
+      "Installation",
+      "Documentary"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.guggenheim.org/artwork/artist/amar-kanwar",
+      "https://www.ishara.org/artists/amar-kanwar/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-009",
+    "name": "Subodh Gupta",
+    "wikipediaTitle": "Subodh_Gupta",
+    "birthYear": 1964,
+    "birthplace": {
+      "city": "Khagaul",
+      "state": "Bihar",
+      "country": "India",
+      "latitude": 25.578,
+      "longitude": 85.045,
+      "source": "https://www.hauserwirth.com/artists/2787-subodh-gupta/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation",
+      "Painting",
+      "Mixed Media"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.hauserwirth.com/artists/2787-subodh-gupta/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-010",
+    "name": "Vivan Sundaram",
+    "wikipediaTitle": "Vivan_Sundaram",
+    "birthYear": 1943,
+    "birthplace": {
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "country": "India",
+      "latitude": 31.1048,
+      "longitude": 77.1734,
+      "source": "https://ssaf.in/vivan-sundaram/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Installation",
+      "Photography",
+      "Video"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://ssaf.in/vivan-sundaram/"
+    ],
+    "featuredWorks": [
+      {
+        "title": "Black Gold",
+        "year": "2013",
+        "medium": "Installation; photograph",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20gold.JPG",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_gold.JPG",
+        "institution": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Fotokannan at Malayalam Wikipedia",
+        "verificationStatus": "verified",
+        "dataNote": "Commons description identifies this as Vivan Sundaram's Black Gold installation at the Kochi-Muziris Biennale."
+      }
+    ]
+  },
+  {
+    "id": "artist-011",
+    "name": "Shilpa Gupta",
+    "wikipediaTitle": "Shilpa_Gupta",
+    "birthYear": 1976,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://www.artnet.com/artists/shilpa-gupta/biography",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Installation",
+      "Sculpture",
+      "Video",
+      "Interactive Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://shilpagupta.com/about/"
+    ],
+    "featuredWorks": [
+      {
+        "title": "Untitled (black inflatable sculpture)",
+        "year": "Photographed 2023",
+        "medium": "Interactive sculpture; installation view",
+        "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Child%20interacting%20with%20%22Untitled%22%20by%20Shilpa%20Gupta%20at%20the%20Singapore%20National%20Gallery.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_interacting_with_%22Untitled%22_by_Shilpa_Gupta_at_the_Singapore_National_Gallery.jpg",
+        "institution": "Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Kiraface",
+        "verificationStatus": "verified",
+        "dataNote": "Commons description identifies the work as Untitled, a black inflatable sculpture by Shilpa Gupta, at the National Gallery Singapore."
+      }
+    ]
+  },
+  {
+    "id": "artist-012",
+    "name": "Reena Saini Kallat",
+    "wikipediaTitle": "Reena_Saini_Kallat",
+    "birthYear": 1973,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://reenakallat.com/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Drawing",
+      "Photography",
+      "Sculpture",
+      "Video"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://reenakallat.com/biography/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-013",
+    "name": "Arpana Caur",
+    "wikipediaTitle": "Arpana_Caur",
+    "birthYear": 1954,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://www.saraswati.foundation/artists/arpana-caur",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Printmaking",
+      "Graphic Art",
+      "Mural"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.saraswati.foundation/artists/arpana-caur"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-014",
+    "name": "Nilima Sheikh",
+    "wikipediaTitle": "Nilima_Sheikh",
+    "birthYear": 1945,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://subcontinent.in/artists/56-nilima-sheikh/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Tempera",
+      "Scroll Painting",
+      "Installation"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://subcontinent.in/artists/56-nilima-sheikh/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-015",
+    "name": "Arpita Singh",
+    "wikipediaTitle": "Arpita_Singh",
+    "birthYear": 1937,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://www.vadehraart.com/artists/31-arpita-singh/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Figurative Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.vadehraart.com/artists/31-arpita-singh/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-016",
+    "name": "Sheela Gowda",
+    "wikipediaTitle": "Sheela_Gowda",
+    "birthYear": 1957,
+    "birthplace": {
+      "city": "Bhadravati",
+      "state": "Karnataka",
+      "country": "India",
+      "latitude": 13.8485,
+      "longitude": 75.705,
+      "source": "https://www.sharjahart.org/en/people/details/gowda-sheela",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Sculpture",
+      "Installation",
+      "Painting",
+      "Drawing"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.sharjahart.org/en/people/details/gowda-sheela",
+      "https://www.getty.edu/vow/ULANFullDisplay?find=&nation=Indian&role=&subjectid=500329356"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-017",
+    "name": "Anju Dodiya",
+    "wikipediaTitle": "Anju_Dodiya",
+    "birthYear": 1963,
+    "birthplace": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 19.076,
+      "longitude": 72.8777,
+      "source": "https://www.creationcontemporaine-asie.com/en/pages/contemporary-indian-artists.html",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Mixed Media"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.creationcontemporaine-asie.com/en/pages/contemporary-indian-artists.html"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-018",
+    "name": "Soma Das",
+    "wikipediaTitle": "Soma_Das",
+    "birthYear": 1979,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://www.emamiart.com/artists/40-soma-das/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Miniature Painting"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.emamiart.com/artists/40-soma-das/biography/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-019",
+    "name": "Jayasri Burman",
+    "wikipediaTitle": "Jayasri_Burman",
+    "birthYear": 1960,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://www.gallerykolkata.com/artist/jayasri-burman/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Drawing",
+      "Illustration"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.gallerykolkata.com/artist/jayasri-burman/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-020",
+    "name": "Kanchan Chander",
+    "wikipediaTitle": "Kanchan_Chander",
+    "birthYear": 1957,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://www.jccaindia.com/artist/kanchan-chander",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Printmaking",
+      "Painting",
+      "Mixed Media"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.jccaindia.com/artist/kanchan-chander"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-021",
+    "name": "Shobha Broota",
+    "wikipediaTitle": "Shobha_Broota",
+    "birthYear": 1943,
+    "birthplace": {
+      "city": "New Delhi",
+      "state": "Delhi",
+      "country": "India",
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "source": "https://antarangart.com/artists/86-shobha-broota/biography/",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Printmaking",
+      "Abstract Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://antarangart.com/artists/86-shobha-broota/biography/"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-022",
+    "name": "Jayanta Roy",
+    "wikipediaTitle": "Jayanta_Roy",
+    "birthYear": 1973,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://www.aakritiartgallery.com/artists/jayanta-roy",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Sculpture",
+      "Conceptual Art"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://www.aakritiartgallery.com/artists/jayanta-roy"
+    ],
+    "featuredWorks": []
+  },
+  {
+    "id": "artist-023",
+    "name": "Subrata Gangopadhyay",
+    "wikipediaTitle": "Subrata_Gangopadhyay",
+    "birthYear": 1959,
+    "birthplace": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "source": "https://domusartgallery.in/artist/subrata-gangopadhyay.html",
+      "verificationStatus": "verified",
+      "locationPrecision": "city"
+    },
+    "practice": [
+      "Painting",
+      "Illustration"
+    ],
+    "profileImage": "",
+    "institutionalSources": [
+      "https://domusartgallery.in/artist/subrata-gangopadhyay.html"
+    ],
+    "featuredWorks": []
+  }
+]

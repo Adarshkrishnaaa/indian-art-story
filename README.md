@@ -77,7 +77,7 @@ MapLibre documentation: <https://maplibre.org/maplibre-gl-js/docs/>
 
 ## Academic submission note
 
-Developed and deployed **Indian Art Story**, an interactive Digital Humanities project that explores the geographical and historical distribution of Indian artists through an interactive map and chronological timeline.The application is hosted on Vercel, with its source code and datasets maintained in GitHub. For the academic submission, the application can serve as the interactive component of the project.The submission platform will be aligned with the DHCI project guidelines, subject to confirmation from the instructor regarding acceptance of an independently hosted web application as an alternative.
+Developed and deployed **Indian Art Story**, an interactive Digital Humanities project created by ADARSH KRISHNA RS as the final project for the Digital Humanities and Cultural Informatics (DHCI) course offered by the School of Cultural Texts and Records (SCTR), Jadavpur University, that explores the geographical and historical distribution of Indian artists through an interactive map and chronological timeline. The application is hosted on Vercel, with its source code and datasets maintained in GitHub. For the academic submission, the application can serve as the interactive component of the project. The submission platform will be aligned with the DHCI project guidelines, subject to confirmation from the instructor regarding acceptance of an independently hosted web application as an alternative.
 
 ## Repository structure
 

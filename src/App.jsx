@@ -40,7 +40,6 @@ export default function App() {
 
           <div className="intro-content">
             <div className="eyebrow small">
-              INDIAN ART STORY · DIGITAL ATLAS
             </div>
 
             <h1>
@@ -58,9 +57,9 @@ export default function App() {
             <div className="intro-meta">
               <span>
                 <span className="meta-dot"></span>
-                INTERACTIVE ARTIST ATLAS
+                
               </span>
-              <span>600–2026 CE</span>
+              <span></span>
             </div>
           </div>
         </section>

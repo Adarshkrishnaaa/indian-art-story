@@ -1,10 +1,10 @@
 # Indian Art Story — A Digital Atlas of Indian Art
 
-Indian Art Story is a Digital Humanities prototype exploring Indian art history through a period-based interactive map. The application is built with React, Vite and MapLibre GL JS. Its data model separates present-day state boundaries from historical political geography and artistic/cultural locations.
+Indian Art Story is a Digital Humanities prototype exploring Indian artists through a period-based interactive map. The application is built with React, Vite and MapLibre GL JS. Its data model separates present-day state boundaries from historical political geography and artistic/cultural locations.
 
 ## Current milestone
 
-This repository contains the Phase 1 application foundation and a map-ready interface:
+This repository contains a map-ready interface:
 
 - React + Vite application shell.
 - MapLibre map with separate modern-state, historical-territory and cultural-centre sources.

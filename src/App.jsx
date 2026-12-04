@@ -16,7 +16,7 @@ export default function App() {
             alt="Indian Art Story logo"
             className="brand-logo"
           />
-          <span className="brand-name">INDIAN ART STORY.</span>
+          <span className="brand-name"></span>
         </div>
 
         <nav className="main-nav" aria-label="Main navigation">

@@ -1232,6 +1232,7 @@ button.artist-profile-link {
     align-items: flex-start;
     flex-direction: column;
   }
+}
   /* Footer layout */
 .site-footer {
   display: grid;

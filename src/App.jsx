@@ -187,22 +187,27 @@ export default function App() {
       </main>
 
       {/* FOOTER */}
-      <footer className="site-footer" id="sources">
-        <div>
-          <span className="brand-name">
-            INDIAN ART STORY<span className="brand-dot">.</span>
-          </span>
+      <footer className="site-footer">
+  <div className="footer-brand">
+    <h3>INDIAN ART STORY.</h3>
+    <p>A spatiotemporal atlas of Indian artists.</p>
+  </div>
 
-          <p>
-            A spatiotemporal atlas of Indian artists.
-          </p>
-        </div>
+  <div className="footer-copyright">
+    <p>
+      © 2026 Indian Art Story. Project design, website structure,
+      original text and compilation © Adarsh Krishna R S.
+      All rights reserved.
+    </p>
+  </div>
 
-        <div className="footer-source">
-          Artist information and references: Wikidata, Wikipedia,
-          museum collections, inscriptions and other documented sources.
-        </div>
-      </footer>
+  <div className="footer-references">
+    <p>
+      Artist information and references: Wikidata, Wikipedia,
+      museum collections and other documented sources.
+    </p>
+  </div>
+</footer>
     </div>
   );
 }

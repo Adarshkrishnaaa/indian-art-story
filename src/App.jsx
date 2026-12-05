@@ -195,16 +195,15 @@ export default function App() {
 
   <div className="footer-copyright">
     <p>
-      © 2026 Indian Art Story. Project design, website structure,
-      original text and compilation © Adarsh Krishna R S.
-      All rights reserved.
+      © 2026 Indian Art Story | Created by Adarsh Krishna R S. All rights reserved.
     </p>
   </div>
 
   <div className="footer-references">
     <p>
-      Artist information and references: Wikidata, Wikipedia,
-      museum collections and other documented sources.
+      Artist information and references:
+      Wikidata, Wikipedia,museum collections
+      and other documented sources.
     </p>
   </div>
 </footer>
